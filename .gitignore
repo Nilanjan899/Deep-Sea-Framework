@@ -1,0 +1,13 @@
+# Ignore compiled binaries and runtime allocations
+*.exe
+libopenblas.dll
+
+# Ignore localized dependency folders
+OpenBLAS-0.3.33-x64-64/
+
+# Ignore the image training dataset
+pizza_not_pizza/
+
+# Ignore local temporary tracking structures
+.vscode/
+.idea/
